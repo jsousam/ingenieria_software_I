@@ -281,6 +281,7 @@
                 <li><a href="#modulo1">Módulo I</a></li>
                 <li><a href="#modulo2">Módulo II</a></li>
                 <li><a href="#modulo3">Módulo III</a></li>
+                <li><a href="#modulo5">Módulo V</a></li>
                 <li><a href="#evaluaciones">Parcial y Evidencias</a></li>
             </ul>
         </nav>
@@ -459,9 +460,58 @@
                         <a href="https://jsousam.github.io/ingenieria_software_I/Ing_Software_I/" target="_blank" class="btn">Ver</a>
                     </div>
                 </div>
+                                <div class="file-item">
+                    <div class="file-info">
+                        <span class="badge">Semana 9</span>
+                        <h4>Laboratorio #6</h4>
+                        <p>Cuadro Comparativo Integral: Análisis del Problema y Concepción del Sistema de Software.</p>
+                    </div>
+                    <div class="btn-group">
+                        <a href="https://jsousam.github.io/ingenieria_software_I/Ing_Software_I/" target="_blank" class="btn">Ver</a>
+                    </div>
+                </div>
             </div>
         </section>
+<section id="modulo5">
+ <h2>Módulo V: RIESGOS DEL DESARROLLO DEL PROYECTO </h2>
+            <p>4.1. Significado de Riesgo </p>
 
+      <p>4.2. Importancia de su análisis e impacto </p>
+
+<p>4.3. Clasificación de los riesgos </p>
+
+<p>4.4. Identificación de la lista de riesgos para un caso práctico </p>
+
+<p>4.5. Análisis para la documentación de riesgos (Plantilla).</p>
+
+<div class="file-list">
+                <div class="file-item">
+                    <div class="file-info">
+                        <span class="badge">Semana 13</span>
+                        <h4>Articulo #1</h4>
+                        <p> Análisis para definir la Visión de un Proyecto.</p>
+                    </div>
+                    <div class="btn-group">
+                        <button class="btn" onclick="openModal('modal-visionproyecto')">Ver</button>
+                        <a href="Evidencias/Visión de Proyecto.pdf" target="_blank" class="btn btn-secondary" download>Descargar</a>
+                    </div>
+                                                        
+            </div>
+            
+<div class="file-list">
+                <div class="file-item">
+                    <div class="file-info">
+                        <span class="badge">Semana 17</span>
+                        <h4>Proyecto Final</h4>
+                        <p>Entrega y presentación del proyecto SGI(Sistema de gestión de inventario)</p>
+                    </div>
+                    <div class="btn-group">
+                     
+                        <a href="Evidencias/sgi.pdf" target="_blank" class="btn btn-secondary" download>Descargar</a>
+                    </div>
+                                                        
+            </div>
+</section>
         <!-- Sección Parcial y Evidencias -->
         <section id="evaluaciones">
             <h2>Evaluaciones y Evidencias</h2>
@@ -478,8 +528,30 @@
                         <button class="btn" onclick="openModal('modal-parcial')">Ver</button>
                         <a href="Evidencias/parcial1.png" target="_blank" class="btn btn-secondary" download>Descargar</a>
                     </div>
-                </div>
+                                                        
             </div>
+              <div class="file-item">
+                    <div class="file-info">
+                        <span class="badge">Semana 10</span>
+                        <h4>Prueba Parcial #2</h4>
+                        <p>Captura de pantalla de la calificación obtenida en la evaluación en línea.</p>
+                    </div>
+                    <div class="btn-group">
+                        <button class="btn" onclick="openModal('modal-parcial2')">Ver</button>
+                        <a href="Evidencias/parcial2.png" target="_blank" class="btn btn-secondary" download>Descargar</a>
+                    </div>
+                </div>
+                         <div class="file-item">
+                    <div class="file-info">
+                        <span class="badge">Semana 15</span>
+                        <h4>Prueba Parcial #3</h4>
+                        <p>Captura de pantalla de la calificación obtenida en la evaluación en línea.</p>
+                    </div>
+                    <div class="btn-group">
+                        <button class="btn" onclick="openModal('modal-parcial3')">Ver</button>
+                        <a href="Evidencias/parcial3.png" target="_blank" class="btn btn-secondary" download>Descargar</a>
+                    </div>
+                </div>
         </section>
     </main>
 
@@ -552,14 +624,22 @@
             </div>
         </div>
     </div>
-
-    <!-- Modal PowerPoint Sustentación -->
-    <div id="modal-ppt" class="modal">
+  <div id="modal-proy-inv" class="modal">
         <div class="modal-content">
-            <button class="close-btn" onclick="closeModal('modal-ppt')">&times;</button>
-            <h3>Evidencia: PowerPoint de Sustentación</h3>
+            <button class="close-btn" onclick="closeModal('modal-proy-inv')">&times;</button>
+            <h3>Evidencia: Proyecto de Investigación</h3>
             <div class="modal-body">
-                <object data="Evidencias/LevantamientoRequerimientosPresentacion.pdf" type="application/pdf"></object>
+                <object data="Evidencias/LevantamientoRequerimientos.pdf" type="application/pdf"></object>
+            </div>
+        </div>
+    </div>
+    <!-- Modal PowerPoint Sustentación -->
+    <div id="modal-visionproyecto" class="modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal('modal-visionproyecto')">&times;</button>
+            <h3>Visión de Proyecto</h3>
+            <div class="modal-body">
+                <object data="Evidencias/Visión de Proyecto.pdf" type="application/pdf"></object>
             </div>
         </div>
     </div>
@@ -585,7 +665,33 @@
             </div>
         </div>
     </div>
-
+    <div id="modal-parcial2" class="modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal('modal-parcial2')">&times;</button>
+            <h3>Evidencia: Nota de Prueba Parcial #2</h3>
+            <div class="modal-body">
+                <img src="Evidencias/parcial2.png" alt="Captura de Nota Parcial 2" style="object-fit: contain;">
+            </div>
+        </div>
+    </div>
+       <div id="modal-parcial3" class="modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal('modal-parcial3')">&times;</button>
+            <h3>Evidencia: Nota de Prueba Parcial #3</h3>
+            <div class="modal-body">
+                <img src="Evidencias/parcial3.png" alt="Captura de Nota Parcial 3" style="object-fit: contain;">
+            </div>
+        </div>
+    </div>
+           <div id="modal-sgi" class="modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal('modal-sgi')">&times;</button>
+            <h3>Proyecto Final Sistema de Gestión de Inventario</h3>
+            <div class="modal-body">
+                <img src="Evidencias/sgi.pdf" alt="Sistema de Gestión de Inventario" style="object-fit: contain;">
+            </div>
+        </div>
+    </div>
     <!-- Script para controlar los modales -->
     <script>
         function openModal(modalId) {
